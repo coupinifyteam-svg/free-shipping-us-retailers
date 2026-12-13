@@ -4,7 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Free Shipping at 10 U.S. Retailers | Coupinify</title>
-  <meta name="description" content="Compare free shipping minimums, coupon timing and member benefits at 10 U.S. retailers. Browse the official policies and download the dated CSV.">
+  <meta name="description" content="Check whether a coupon puts your cart below the free shipping minimum. Compare guest and member rules for 10 U.S. retailers and download the CSV.">
+  <link rel="canonical" href="https://coupinifyteam-svg.github.io/free-shipping-us-retailers/">
+  <meta name="google-site-verification" content="GOI_4UnnHR56zz905gMbc5ICUdyCbOEcVq7eUwuAVtU" />
+  <meta property="og:title" content="Free Shipping at 10 U.S. Retailers | Coupinify">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coupinifyteam-svg.github.io/free-shipping-us-retailers/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#143a2d">
   <style>
@@ -250,6 +255,38 @@
       #filter-count { margin-left: 0; }
       .filter input, .filter select { width: 100%; }
     }
+  
+    .hero{grid-template-columns:1fr minmax(20rem,.92fr);padding:clamp(1.5rem,4vw,3.2rem);gap:2rem}
+    .hero>*{min-width:0}
+    .hero h1{font-size:clamp(2.6rem,5.6vw,4.5rem)}
+    .hero .scope{color:#f5dc95}
+    .hero .jump{color:white;font-weight:600;display:inline-flex;min-height:44px;align-items:center}
+    .ticket{background:var(--panel);color:var(--forest);border-radius:1.15rem;padding:clamp(1rem,2vw,1.6rem);box-shadow:0 12px 24px #09251430}
+    .ticket h2{font-size:1.55rem}
+    .ticket label{display:grid;gap:.25rem;font-weight:650;font-size:.9rem;min-width:0;margin-top:.75rem}
+    .ticket input,.ticket select{width:100%;min-width:0;font:400 1rem system-ui}
+    .ticket .pair{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+    .ticket p{font-size:.88rem;margin:.45rem 0;line-height:1.45}
+    .ticket .sum{border-top:1px dashed #91aa99;margin-top:1rem;padding-top:.7rem;overflow-wrap:anywhere}
+    .sum strong{font:700 1.65rem Georgia,serif}
+    .ticket a{display:block;padding:.7rem .85rem;background:var(--mint);border-radius:.55rem;font-weight:700;font-size:.91rem;margin-top:.8rem}
+    .ticket a:focus-visible{outline-color:var(--forest)}
+    .ticket button{cursor:pointer;background:none;border:0;color:var(--green);text-decoration:underline;min-height:44px;font:inherit;font-size:.85rem;padding:0}
+    .ticket .actions{display:flex;justify-content:space-between;gap:.5rem}
+    .download{margin:.6rem 0}
+    @media(max-width:52rem){
+      .hero{grid-template-columns:minmax(0,1fr);gap:.8rem;padding:1rem}
+      .wrap{padding-inline:.75rem}
+      .masthead{padding-block:.7rem}
+      .hero h1{font-size:clamp(1.9rem,8vw,2.6rem);max-width:19ch}
+      .hero .lead{margin:.5rem 0 0;font-size:.93rem}
+      .scope{font-size:.8rem}
+      .ticket{padding:.9rem}
+      .ticket .pair{gap:.4rem}
+      .ticket label{font-size:.82rem}
+      .ticket .sum strong{font-size:1.4rem}
+      .masthead>span{font-size:.78rem}
+    }
   </style>
 </head>
 <body>
@@ -263,18 +300,28 @@
       <div>
         <p class="scope">U.S. online orders · Policies checked <time datetime="2026-11-18">November 18, 2026</time></p>
         <h1 id="page-title">Free shipping at 10 U.S. retailers</h1>
-        <p class="lead">Look up the shipping minimum, which discounts count, and whether your membership changes the threshold.</p>
-        <a class="download" href="./free-shipping-us-retailers.csv" download="free-shipping-us-retailers.csv">Download CSV</a>
+        <p class="lead">Eight of these ten retailers apply at least one shipping minimum after discounts. Check your eligible items before adding anything extra.</p>
+        <a class="jump" href="#lookup-title">Compare all 10 policies ↓</a>
       </div>
-      <div class="finding">
-        <div class="number">8 of 10</div>
-        <p>retailers calculate at least one free-shipping minimum after discounts.</p>
+      <div class="ticket" id="ticket" hidden>
+        <h2>Will my cart qualify?</h2>
+        <p>Guest checkout · Enter eligible items before tax and shipping. Sample amounts are editable.</p>
+        <label>Retailer<select id="shop"><option value="0">Target</option><option value="1">Best Buy</option><option value="2">Sephora</option><option value="3">Kohl&#x27;s</option><option value="4">Gap</option><option value="5">L.L.Bean</option><option value="6">Walgreens</option><option value="7">Levi&#x27;s</option><option value="8">CVS</option><option value="9">Nordstrom</option></select></label>
+        <div class="pair">
+          <label>Cart before code ($)<input inputmode="decimal" id="cart" value="40" maxlength="10"></label>
+          <label>Discount ($)<input inputmode="decimal" id="cut" value="8" maxlength="10"></label>
+        </div>
+        <div class="sum" role="status" aria-atomic="true"><strong id="answer"></strong><p id="reason"></p></div>
+        <div class="actions"><button type="button" id="ex1">Try $40 − $8</button><button type="button" id="ex2">Try $45 − $10</button></div>
+        <p>Members may qualify for different rates. Confirm item and address eligibility at checkout.</p>
+        <a href="https://coupinify.com/blog/is-free-shipping-worth-it#free-standard-shipping-at-10-us-retailers">See the 10-retailer table on Coupinify →</a>
       </div>
     </section>
 
     <section class="lookup" aria-labelledby="lookup-title">
       <h2 id="lookup-title">Compare shipping policies</h2>
       <p class="guidance">Start with your guest or member threshold, then compare it with the qualifying subtotal shown for your delivery address. The retailer links open the official policies.</p>
+      <a class="download" href="./free-shipping-us-retailers.csv" download="free-shipping-us-retailers.csv">Download CSV · 10 retailers</a>
       <div class="filters" id="filter-controls" hidden>
         <div class="filter">
           <label for="retailer-filter">Retailer</label>
@@ -378,6 +425,32 @@
     </section>
   </main>
   <script>
+    const limits = [35, 35, 50, 49, null, 75, 35, null, 35, 0];
+    const usd = cents => (cents/100).toLocaleString('en-US',{style:'currency',currency:'USD'});
+    function estimate(i,a,b){
+      const valid = v => /^(?:\d{1,7}(?:\.\d{0,2})?|\.\d{1,2})$/.test(v.trim());
+      if(!valid(a)||!valid(b)) return ['Check both amounts','Use nonnegative dollar amounts with up to two decimal places.'];
+      const before=Math.round(Number(a)*100), off=Math.round(Number(b)*100), net=before-off;
+      if(off>before||!before) return ['Check the cart','Enter a positive cart and a discount no larger than the cart.'];
+      if(limits[i]===null) return ['Guest rates apply',usd(net)+' after discount. No guest threshold is listed here. Check the member options below.'];
+      const min=limits[i]*100;
+      if(!min) return ['No minimum on most items',usd(net)+' after discount. Check for item exceptions.'];
+      const gap=x=>x<min?usd(min-x)+' short':'Minimum met';
+      if(i===2) return ['Check both totals','Sephora does not specify when it checks the $50 minimum. Before the code ('+usd(before)+') — '+gap(before)+'. After ('+usd(net)+') — '+gap(net)+'.'];
+      return [gap(net),usd(before)+' − '+usd(off)+' = '+usd(net)+' against a '+usd(min)+' minimum.'+(net<min?' Compare the gap with the shipping fee before adding an item.':'')];
+    }
+    const byId=id=>document.getElementById(id);
+    function refreshCart(){
+      const [title,detail]=estimate(+byId('shop').value,byId('cart').value,byId('cut').value);
+      byId('answer').textContent=title;
+      byId('reason').textContent=detail;
+    }
+    byId('ticket').addEventListener('input',refreshCart);
+    function sample(a,b){byId('cart').value=a;byId('cut').value=b;refreshCart()}
+    byId('ex1').onclick=()=>sample(40,8);
+    byId('ex2').onclick=()=>sample(45,10);
+    refreshCart();
+    byId('ticket').hidden=false;
     const retailerFilter = document.querySelector('#retailer-filter');
     const timingFilter = document.querySelector('#timing-filter');
     const policyRows = Array.from(document.querySelectorAll('#policy-table tbody tr'));
