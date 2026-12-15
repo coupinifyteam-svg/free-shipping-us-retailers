@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free Shipping at 10 U.S. Retailers | Coupinify</title>
-  <meta name="description" content="Check whether a coupon puts your cart below the free shipping minimum. Compare guest and member rules for 10 U.S. retailers and download the CSV.">
+  <title>Free Shipping at 25 U.S. Retailers | Coupinify</title>
+  <meta name="description" content="Check whether a coupon puts your cart below the free shipping minimum. Compare guest and member rules for 25 U.S. retailers and download the CSV.">
   <link rel="canonical" href="https://coupinifyteam-svg.github.io/free-shipping-us-retailers/">
   <meta name="google-site-verification" content="GOI_4UnnHR56zz905gMbc5ICUdyCbOEcVq7eUwuAVtU" />
-  <meta property="og:title" content="Free Shipping at 10 U.S. Retailers | Coupinify">
+  <meta property="og:title" content="Free Shipping at 25 U.S. Retailers | Coupinify">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://coupinifyteam-svg.github.io/free-shipping-us-retailers/">
   <meta name="robots" content="index, follow">
@@ -287,7 +287,7 @@
       .ticket .sum strong{font-size:1.4rem}
       .masthead>span{font-size:.78rem}
     }
-  </style>
+  .before-discounts{background:#ffedbe;color:#614211} .policy-links{flex-wrap:wrap} #shop{max-width:100%} </style>
 </head>
 <body>
   <header class="masthead wrap">
@@ -298,15 +298,15 @@
   <main class="wrap">
     <section class="hero" aria-labelledby="page-title">
       <div>
-        <p class="scope">U.S. online orders · Policies checked <time datetime="2026-11-18">November 18, 2026</time></p>
-        <h1 id="page-title">Free shipping at 10 U.S. retailers</h1>
-        <p class="lead">Eight of these ten retailers apply at least one shipping minimum after discounts. Check your eligible items before adding anything extra.</p>
-        <a class="jump" href="#lookup-title">Compare all 10 policies ↓</a>
+        <p class="scope">U.S. online orders · Policies checked <time datetime="2026-12-14">December 14, 2026</time></p>
+        <h1 id="page-title">Free shipping at 25 U.S. retailers</h1>
+        <p class="lead">A $40 cart with an $8 coupon drops to $32. At Target, that leaves a guest $3 short of free shipping. Try your cart or compare the rules by store.</p>
+        <a class="jump" href="#lookup-title">Compare all 25 policies ↓</a>
       </div>
       <div class="ticket" id="ticket" hidden>
         <h2>Will my cart qualify?</h2>
         <p>Guest checkout · Enter eligible items before tax and shipping. Sample amounts are editable.</p>
-        <label>Retailer<select id="shop"><option value="0">Target</option><option value="1">Best Buy</option><option value="2">Sephora</option><option value="3">Kohl&#x27;s</option><option value="4">Gap</option><option value="5">L.L.Bean</option><option value="6">Walgreens</option><option value="7">Levi&#x27;s</option><option value="8">CVS</option><option value="9">Nordstrom</option></select></label>
+        <label>Retailer<select id="shop"><option value="0">Apple</option><option value="1">bareMinerals</option><option value="2">Barnes &amp; Noble</option><option value="3">Best Buy</option><option value="4">Chewy</option><option value="5">CVS</option><option value="6">Forever 21</option><option value="7">Gap</option><option value="8">Kohl’s</option><option value="9">L.L.Bean</option><option value="10">Levi’s</option><option value="11">LOFT</option><option value="12">lululemon</option><option value="13">Nike</option><option value="14">Nordstrom</option><option value="15">Nordstrom Rack</option><option value="16">Petco</option><option value="17">PetSmart</option><option value="18">REI</option><option value="19">Sally Beauty</option><option value="20">Sephora</option><option value="21" selected>Target</option><option value="22">Walgreens</option><option value="23">Walmart</option><option value="24">Zappos</option></select></label>
         <div class="pair">
           <label>Cart before code ($)<input inputmode="decimal" id="cart" value="40" maxlength="10"></label>
           <label>Discount ($)<input inputmode="decimal" id="cut" value="8" maxlength="10"></label>
@@ -314,14 +314,14 @@
         <div class="sum" role="status" aria-atomic="true"><strong id="answer"></strong><p id="reason"></p></div>
         <div class="actions"><button type="button" id="ex1">Try $40 − $8</button><button type="button" id="ex2">Try $45 − $10</button></div>
         <p>Members may qualify for different rates. Confirm item and address eligibility at checkout.</p>
-        <a href="https://coupinify.com/blog/is-free-shipping-worth-it#free-standard-shipping-at-10-us-retailers">See the 10-retailer table on Coupinify →</a>
+        <a href="https://coupinify.com/blog/is-free-shipping-worth-it#free-standard-shipping-at-25-us-retailers">See the 25-retailer table on Coupinify →</a>
       </div>
     </section>
 
     <section class="lookup" aria-labelledby="lookup-title">
       <h2 id="lookup-title">Compare shipping policies</h2>
-      <p class="guidance">Start with your guest or member threshold, then compare it with the qualifying subtotal shown for your delivery address. The retailer links open the official policies.</p>
-      <a class="download" href="./free-shipping-us-retailers.csv" download="free-shipping-us-retailers.csv">Download CSV · 10 retailers</a>
+      <p class="guidance">Start with your guest or member threshold, then compare it with the qualifying subtotal shown for your delivery address. The timing filter includes member-only offers. Retailer links open the official policies.</p>
+      <a class="download" href="./free-shipping-us-retailers.csv" download="free-shipping-us-retailers.csv">Download CSV · 25 retailers</a>
       <div class="filters" id="filter-controls" hidden>
         <div class="filter">
           <label for="retailer-filter">Retailer</label>
@@ -331,12 +331,12 @@
           <label for="timing-filter">Coupon timing</label>
           <select id="timing-filter">
             <option value="">All policies</option>
-            <option value="after-discounts">After discounts</option>
-            <option value="not-stated">Not stated</option>
+            <option value="subtotal">Subtotal may change (REI)</option><option value="before-discounts">Before discounts</option><option value="after-discounts">After discounts</option>
+            <option value="not-stated">Timing unclear</option>
             <option value="no-minimum">No minimum</option>
           </select>
         </div>
-        <p id="filter-count" role="status">Showing 10 of 10 retailers</p>
+        <p id="filter-count" role="status">Showing 25 of 25 retailers</p>
       </div>
       <div class="table-frame">
         <table id="policy-table" role="table">
@@ -349,68 +349,131 @@
               <th role="columnheader" scope="col">Exceptions and official policies</th>
             </tr>
           </thead>
-          <tbody role="rowgroup">
-          <tr role="row" data-retailer="target" data-timing="after-discounts">
-            <th role="rowheader" scope="row">Target</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$35 for guest orders.</strong><p>Eligible orders can ship free with Target Circle Card payment or Circle 360 membership. Some items still have a minimum.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After qualifying promotions and discounts, before tax.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Applies to the contiguous 48 states and APO/FPO addresses. Alaska, Hawaii and U.S. territories have separate rules.</p><div class="policy-links"><a href="https://www.target.com/help/articles/promotions-coupons/current-promotions" aria-label="Target Shipping terms">Shipping terms</a><a href="https://www.target.com/help/article/000057407" aria-label="Target Card and membership">Card and membership</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="best buy" data-timing="after-discounts">
-            <th role="rowheader" scope="row">Best Buy</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$35 for guest orders.</strong><p>My Best Buy, Plus and Total have no minimum for eligible items.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After coupons, before tax.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Marketplace products are excluded. Some digital gift cards and scheduled-delivery items do not count toward the minimum.</p><div class="policy-links"><a href="https://www.bestbuy.com/site/help-topics/free-shipping/pcmcat276800050002.c?id=pcmcat276800050002" aria-label="Best Buy Free shipping policy">Free shipping policy</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="sephora" data-timing="not-stated">
-            <th role="rowheader" scope="row">Sephora</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$50 at guest checkout.</strong><p>Beauty Insider is free to join and has no minimum for standard shipping.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag not-stated">Not stated</span><p>The guest minimum excludes tax. Sephora does not state whether the minimum is checked before or after a promo code.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Some restricted products cannot ship to Alaska, Hawaii or Puerto Rico.</p><div class="policy-links"><a href="https://www.sephora.com/beauty/shipping-information" aria-label="Sephora U.S. shipping policy">U.S. shipping policy</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="kohl’s" data-timing="after-discounts">
-            <th role="rowheader" scope="row">Kohl’s</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$49 for eligible orders, including guest checkout.</strong></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After coupons and Kohl’s Cash, before tax.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Oversized items may carry a surcharge.</p><div class="policy-links"><a href="https://www.kohls.com/faq/article/5" aria-label="Kohl’s Shipping rates">Shipping rates</a><a href="https://www.kohls.com/faq/article/94" aria-label="Kohl’s Coupon rules">Coupon rules</a><a href="https://www.kohls.com/faq/article/12" aria-label="Kohl’s Qualifying subtotal">Qualifying subtotal</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="gap" data-timing="after-discounts">
-            <th role="rowheader" scope="row">Gap</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>Guest shipping rates apply.</strong><p>Signed-in Encore Core members get Basic shipping from $50. Premier and All-Access get Standard shipping from $50. All-Access gets Standard shipping from $35 with an eligible Encore or Gap Inc. card.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After discounts, before tax.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>One delivery address. Third-party wallets, including Apple Pay and Google Pay, do not qualify for the card benefit on orders of $35–$49.99.</p><div class="policy-links"><a href="https://www.gap.com/customer-service/shipping-handling-information?cid=1192375" aria-label="Gap Shipping rates">Shipping rates</a><a href="https://www.gap.com/customer-service/encore-program?cid=1099008" aria-label="Gap Encore terms">Encore terms</a><a href="https://www.gap.com/customer-service/encore-program-credit-card-faq?cid=1099006" aria-label="Gap Encore card FAQ">Encore card FAQ</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="l.l.bean" data-timing="after-discounts">
-            <th role="rowheader" scope="row">L.L.Bean</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$75 for guest orders.</strong><p>Rewards members qualify from $50. L.L.Bean Mastercard holders have no minimum when paying with the card or entirely with Bean Bucks.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After promotions and discounts. The Rewards minimum is checked before applying Bean Bucks.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>One U.S. address. Gift cards, taxes and fees are excluded from the $75 minimum. Oversized freight is excluded from the card benefit.</p><div class="policy-links"><a href="https://www.llbean.com/llb/shop/514129?nav=ftlink-116671" aria-label="L.L.Bean Standard shipping policy">Standard shipping policy</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="walgreens" data-timing="after-discounts">
-            <th role="rowheader" scope="row">Walgreens</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$35 for eligible Ship to Home orders, including guest checkout.</strong></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After promo codes and paperless coupons, excluding sales tax and shipping fees.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Gift cards do not count. Photo orders are excluded. Packages over 20 lb may carry a surcharge.</p><div class="policy-links"><a href="https://www.walgreens.com/topic/help/shipping/shipping_help_main.jsp?foot=shipping" aria-label="Walgreens Shipping FAQ">Shipping FAQ</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="levi’s" data-timing="after-discounts">
-            <th role="rowheader" scope="row">Levi’s</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>Guest Standard Ground typically costs $7.95.</strong><p>Red Tab is free to join and includes Standard Ground on eligible orders from $75.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>The Red Tab minimum is calculated after all discounts.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Levi’s SecondHand purchases are excluded from Red Tab shipping benefits.</p><div class="policy-links"><a href="https://help.levi.com/hc/en-us/articles/360024926952-How-much-does-shipping-cost" aria-label="Levi’s Shipping rates">Shipping rates</a><a href="https://help.levi.com/hc/en-us/articles/360034420031-What-is-Levi-s-Red-Tab-Member-Program" aria-label="Levi’s Red Tab benefits">Red Tab benefits</a><a href="https://help.levi.com/hc/en-us/articles/28699865546381-Levi-s-Secondhand-Program" aria-label="Levi’s SecondHand policy">SecondHand policy</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="cvs" data-timing="after-discounts">
-            <th role="rowheader" scope="row">CVS</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>$35 for eligible 1–4 day nonprescription shipping.</strong><p>Paid ExtraCare Plus members qualify from $10 for eligible orders.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>The $35 minimum is set after discounts. The $10 minimum is checked after coupons, promotions, rewards and discounts, before tax.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Bulky or restricted products may carry a surcharge or be excluded. Prescription orders have separate rules.</p><div class="policy-links"><a href="https://www.cvs.com/shop?icid=cvs-home-s1-bopis" aria-label="CVS Nonprescription shipping">Nonprescription shipping</a><a href="https://www.cvs.com/retail/help/help-subtopic-help-with-extracare" aria-label="CVS ExtraCare Plus shipping">ExtraCare Plus shipping</a></div></td>
-          </tr>
-          <tr role="row" data-retailer="nordstrom" data-timing="no-minimum">
-            <th role="rowheader" scope="row">Nordstrom</th>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span><strong>No minimum on most items.</strong><p>No membership required.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag no-minimum">No minimum</span><p>No spending minimum to recalculate after a coupon.</p></td>
-            <td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Alaska, Hawaii and Puerto Rico are included in the general policy. Marketplace sellers do not ship to those locations.</p><div class="policy-links"><a href="https://www.nordstrom.com/browse/services/shipping-methods-charges/free-shipping" aria-label="Nordstrom Free shipping policy">Free shipping policy</a></div></td>
-          </tr>
-          </tbody>
+          <tbody role="rowgroup"><tr role="row" data-retailer="Apple" data-timing="no-minimum">
+<th role="rowheader" scope="row">Apple</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>No minimum or membership required for standard delivery.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag no-minimum">No minimum</span><p>No spending threshold.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>A coupon cannot put you below a minimum. Faster courier options may cost extra.</p><div class="policy-links"><a href="https://www.apple.com/shop/help/shipping_delivery">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="bareMinerals" data-timing="after-discounts">
+<th role="rowheader" scope="row">bareMinerals</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$60 for regular orders. Eligible subscription orders ship free.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After discounts.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Gift card values, tax and handling fees do not count. Includes U.S. territories.</p><div class="policy-links"><a href="https://www.bareminerals.com/pages/offers">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Barnes &amp; Noble" data-timing="after-discounts">
+<th role="rowheader" scope="row">Barnes &amp; Noble</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$60 for guests and Rewards members. Sign in for the $15 Premium or Legacy minimum.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>The $60 threshold is after coupons and before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Membership Rewards are an exception. Gift cards, digital products and unusually heavy items do not qualify.</p><div class="policy-links"><a href="https://help.barnesandnoble.com/hc/en-us/articles/5335188103323-Free-Shipping-Requirements">Shipping terms</a> <a href="https://help.barnesandnoble.com/hc/en-us/articles/5178360128283-Member-Free-Shipping">Member benefits</a></div></td></tr>
+<tr role="row" data-retailer="Best Buy" data-timing="after-discounts">
+<th role="rowheader" scope="row">Best Buy</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$35 for guests. My Best Buy, Plus and Total members have no minimum for eligible items.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>Calculated after coupons and before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Marketplace products are excluded. Select digital gift cards and scheduled-delivery items do not count toward $35.</p><div class="policy-links"><a href="https://www.bestbuy.com/site/help-topics/free-shipping/pcmcat276800050002.c?id=pcmcat276800050002">Free shipping policy</a></div></td></tr>
+<tr role="row" data-retailer="Chewy" data-timing="before-discounts">
+<th role="rowheader" scope="row">Chewy</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$49 or more under the detailed rule. Chewy+ has no minimum.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag before-discounts">Before discounts</span><p>Before discounts and tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>The heading says “over $49,” so check the shipping line at exactly $49. Excludes Alaska and Hawaii.</p><div class="policy-links"><a href="https://www.chewy.com/customer-care/shipping-and-tracking/shipping-information">Shipping terms</a> <a href="https://www.chewy.com/app/membership">Member benefits</a></div></td></tr>
+<tr role="row" data-retailer="CVS" data-timing="after-discounts">
+<th role="rowheader" scope="row">CVS</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>Eligible nonprescription orders of $35 or more qualify for free standard shipping. For most orders that CVS ships within the 48 contiguous states, standard shipping generally takes 1–4 business days after processing. Paid ExtraCare Plus members qualify from $10 on eligible orders.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>The $35 minimum is calculated after all discounts. The $10 member minimum is calculated after coupons, promotions, rewards and discounts, before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Bulky or restricted items may be excluded or carry a surcharge. Prescriptions have separate rules.</p><div class="policy-links"><a href="https://www.cvs.com/retail/help/help-subtopic-shipping-information">standard shipping generally takes 1–4 business days after processing</a> <a href="https://www.cvs.com/shop?icid=cvs-home-s1-bopis">Nonprescription shipping terms</a> <a href="https://www.cvs.com/extracare/overview">ExtraCare Plus shipping FAQ</a></div></td></tr>
+<tr role="row" data-retailer="Forever 21" data-timing="after-discounts">
+<th role="rowheader" scope="row">Forever 21</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$50 in one transaction. Choose Standard Shipping at checkout.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After discounts, before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Only eligible Forever 21 items count. Excludes third-party brands, Alaska, Hawaii, U.S. territories, PO boxes and APO/FPO addresses.</p><div class="policy-links"><a href="https://www.forever21.com/policies/shipping-policy">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Gap" data-timing="after-discounts">
+<th role="rowheader" scope="row">Gap</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>Guest shipping rates apply. Signed-in Encore Core members get Basic shipping at $50. Premier and All-Access members get Standard shipping at $50. All-Access members paying with an eligible Encore or Gap Inc. card get Standard shipping at $35.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>Calculated after discounts and before tax, for delivery to one address.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>The $35 card benefit excludes payments through Apple Pay, Google Pay and other third-party wallets on orders from $35 to $49.99.</p><div class="policy-links"><a href="https://www.gap.com/customer-service/shipping-handling-information?cid=1192375">Shipping rates</a> <a href="https://www.gap.com/customer-service/encore-program?cid=1099008">Encore terms</a> <a href="https://www.gap.com/customer-service/encore-program-credit-card-faq?cid=1099006">Encore FAQ</a></div></td></tr>
+<tr role="row" data-retailer="Kohl’s" data-timing="after-discounts">
+<th role="rowheader" scope="row">Kohl’s</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$49 for eligible orders. Guests can qualify.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>Calculated after coupons and before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Kohl’s Cash reduces the qualifying subtotal. Oversized items may carry a surcharge.</p><div class="policy-links"><a href="https://www.kohls.com/faq/article/5">Shipping rates</a> <a href="https://www.kohls.com/faq/article/94">Coupon rules</a> <a href="https://www.kohls.com/faq/article/12">How the subtotal is calculated</a></div></td></tr>
+<tr role="row" data-retailer="L.L.Bean" data-timing="after-discounts">
+<th role="rowheader" scope="row">L.L.Bean</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$75 for guests and $50 for Rewards members. L.L.Bean Mastercard holders have no minimum when paying with the card or entirely with Bean Bucks.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>Calculated after promotions and discounts.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>The Rewards minimum is calculated before applying Bean Bucks. Orders ship to one U.S. address. Gift cards, taxes and fees do not count toward the $75 minimum. Oversized freight is excluded from the card benefit.</p><div class="policy-links"><a href="https://www.llbean.com/llb/shop/510623?page=shipping-information">Standard shipping policy</a></div></td></tr>
+<tr role="row" data-retailer="Levi’s" data-timing="after-discounts">
+<th role="rowheader" scope="row">Levi’s</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>Standard Ground is typically $7.95 for guests. Red Tab is free to join and includes free Standard Ground on eligible orders of $75 or more.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>The $75 minimum is calculated after all discounts.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Red Tab shipping benefits exclude Levi’s SecondHand purchases.</p><div class="policy-links"><a href="https://help.levi.com/hc/en-us/articles/360024926952-How-much-does-shipping-cost">Shipping rates</a> <a href="https://help.levi.com/hc/en-us/articles/360034420031-What-is-Levi-s-Red-Tab-Member-Program">Red Tab benefits</a> <a href="https://help.levi.com/hc/en-us/articles/28699865546381-Levi-s-Secondhand-Program">SecondHand policy</a></div></td></tr>
+<tr role="row" data-retailer="LOFT" data-timing="after-discounts">
+<th role="rowheader" scope="row">LOFT</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$99 under the public standard shipping offer. No code required.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After discounts, before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Excludes Alaska, Hawaii and Puerto Rico. Shipping to multiple addresses can cost extra.</p><div class="policy-links"><a href="https://www.loft.com/customer-service/shipping/shipping.html">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="lululemon" data-timing="no-minimum">
+<th role="rowheader" scope="row">lululemon</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>No minimum or membership required for standard U.S. shipping.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag no-minimum">No minimum</span><p>No spending threshold.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Express and Priority shipping cost extra regardless of the standard shipping offer.</p><div class="policy-links"><a href="https://shop.lululemon.com/help/shipping-and-delivery">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Nike" data-timing="not-stated">
+<th role="rowheader" scope="row">Nike</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$75 for guests or $50 for signed-in Nike Members. Membership is free.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag not-stated">Timing unclear</span><p>Coupon timing is unclear.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>The offer covers standard shipping. Check expedited rates separately.</p><div class="policy-links"><a href="https://www.nike.com/help/a/free-shipping">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Nordstrom" data-timing="no-minimum">
+<th role="rowheader" scope="row">Nordstrom</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>Free standard shipping on most items with no order minimum or membership requirement.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag no-minimum">No minimum</span><p>No spending threshold.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>There is no spending threshold to recalculate after a coupon. Alaska, Hawaii and Puerto Rico are included in the general policy. Marketplace sellers do not ship to those destinations.</p><div class="policy-links"><a href="https://www.nordstrom.com/browse/services/shipping-methods-charges/free-shipping">Free shipping policy</a></div></td></tr>
+<tr role="row" data-retailer="Nordstrom Rack" data-timing="not-stated">
+<th role="rowheader" scope="row">Nordstrom Rack</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>Over $89 before tax on most orders. No membership required.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag not-stated">Timing unclear</span><p>Coupon timing is unclear.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Surcharges still apply in Alaska, Hawaii and Puerto Rico. Colorado has a delivery fee.</p><div class="policy-links"><a href="https://www.nordstromrack.com/customer-service/ship-return-policy">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Petco" data-timing="not-stated">
+<th role="rowheader" scope="row">Petco</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$49 in eligible merchandise. No shipping code required.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag not-stated">Timing unclear</span><p>Coupon timing is unclear.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Tax and shipping do not count. Excludes gift cards, frozen food and orders over 300 lb.</p><div class="policy-links"><a href="https://www.petco.com/content/petco/PetcoStore/en_US/pet-services/help/help-shipping.html">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="PetSmart" data-timing="after-discounts">
+<th role="rowheader" scope="row">PetSmart</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>Over $49 for signed-in Treats Rewards members.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After discounts, before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Covers the contiguous U.S. and APO/FPO addresses. Live pets and some fresh or frozen foods are excluded.</p><div class="policy-links"><a href="https://www.petsmart.com/help/promotional-terms">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="REI" data-timing="subtotal">
+<th role="rowheader" scope="row">REI</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$100 for nonmembers. No minimum for REI Co-op members.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag subtotal">Subtotal may change</span><p>Discounts can change the qualifying pretax subtotal.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>REI excludes gift cards and special orders. Some bulky items carry a surcharge.</p><div class="policy-links"><a href="https://www.rei.com/terms/free-shipping">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Sally Beauty" data-timing="after-discounts">
+<th role="rowheader" scope="row">Sally Beauty</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$40 for standard ground shipping. No membership required.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>After discounts, before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Limited to the 48 contiguous states. Expedited shipping costs extra.</p><div class="policy-links"><a href="https://www.sallybeauty.com/help/shipping-information/">Shipping terms</a></div></td></tr>
+<tr role="row" data-retailer="Sephora" data-timing="not-stated">
+<th role="rowheader" scope="row">Sephora</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$50 at guest checkout. Beauty Insider is free to join and has no minimum for standard shipping.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag not-stated">Timing unclear</span><p>The $50 minimum excludes tax. Coupon timing is unspecified.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Some restricted items cannot ship to Alaska, Hawaii or Puerto Rico.</p><div class="policy-links"><a href="https://www.sephora.com/beauty/shipping-information">U.S. shipping policy</a></div></td></tr>
+<tr role="row" data-retailer="Target" data-timing="after-discounts">
+<th role="rowheader" scope="row">Target</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$35 for guests. Eligible items ship free with a Target Circle Card payment or Circle 360 membership. Select items may still have a minimum.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>The $35 minimum is calculated after applicable promotions and discounts, before tax.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>It covers the 48 contiguous states and APO/FPO addresses. Alaska, Hawaii and U.S. territories have separate rules.</p><div class="policy-links"><a href="https://www.target.com/help/articles/promotions-coupons/current-promotions">$35 shipping terms</a> <a href="https://www.target.com/help/article/000057407">Card and membership benefits</a></div></td></tr>
+<tr role="row" data-retailer="Walgreens" data-timing="after-discounts">
+<th role="rowheader" scope="row">Walgreens</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$35 for eligible orders with Ship to Home. Guests can qualify.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag after-discounts">After discounts</span><p>Calculated after promo codes and paperless coupons, excluding sales tax and shipping charges.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Gift cards do not count. Photo orders are excluded and packages over 20 lb can incur a surcharge.</p><div class="policy-links"><a href="https://www.walgreens.com/topic/help/shipping/shipping_help_main.jsp?foot=shipping">Shipping FAQ</a></div></td></tr>
+<tr role="row" data-retailer="Walmart" data-timing="not-stated">
+<th role="rowheader" scope="row">Walmart</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>$35 for regular shipping. No minimum for Walmart+ on eligible items sold or shipped by Walmart.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag not-stated">Timing unclear</span><p>Coupon timing is unclear.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Marketplace sellers can charge separately. Freight, oversized items and delivery from a store have separate rules.</p><div class="policy-links"><a href="https://www.walmart.com/help/article/the-new-walmart-site-and-app-experience/27f2678cb25a40a7b57a359fec3ca67f">Shipping terms</a> <a href="https://www.walmart.com/help/article/walmart-benefits-free-delivery-from-your-store-and-early-access-deals/d1738a201207485c99fd53ccdbc49699">Member benefits</a></div></td></tr>
+<tr role="row" data-retailer="Zappos" data-timing="no-minimum">
+<th role="rowheader" scope="row">Zappos</th>
+<td role="cell"><span class="cell-label" aria-hidden="true">Minimum and membership</span>No minimum or membership required for standard shipping.</td>
+<td role="cell"><span class="cell-label" aria-hidden="true">When coupons count</span><span class="tag no-minimum">No minimum</span><p>No spending threshold.</p></td>
+<td role="cell"><span class="cell-label" aria-hidden="true">Exceptions and official policies</span><p>Includes U.S. territories and military APO/FPO addresses. VIP expedited shipping has geographic restrictions.</p><div class="policy-links"><a href="https://www.zappos.com/c/shipping-and-returns">Shipping terms</a></div></td></tr></tbody>
         </table>
         <p id="filter-empty" hidden>No retailers match. Try another name or coupon timing.</p>
       </div>
@@ -419,24 +482,26 @@
     <section class="notes" aria-labelledby="notes-title">
       <h2 id="notes-title">How the data was checked</h2>
       <div>
-        <p>The table summarizes published terms for U.S. standard shipping. Member and delivery exceptions are recorded in the row where they apply. Policies can change, so compare the actual checkout total for your order.</p>
-        <a href="https://coupinify.com/blog/is-free-shipping-worth-it#free-standard-shipping-at-10-us-retailers">See the original 10-retailer table on Coupinify</a>
+        <p>We reviewed published policies without placing test orders. The table summarizes published terms for U.S. standard shipping. Member and delivery exceptions are recorded in the row where they apply. Policies can change, so compare the actual checkout total for your order.</p>
+        <a href="https://coupinify.com/blog/is-free-shipping-worth-it#free-standard-shipping-at-25-us-retailers">See the original 25-retailer table on Coupinify</a>
       </div>
     </section>
   </main>
   <script>
-    const limits = [35, 35, 50, 49, null, 75, 35, null, 35, 0];
+    const limits = [0, 60, 60, 35, 49, 35, 50, null, 49, 75, null, 99, 0, 75, 0, 89.01, 49, null, 100, 40, 50, 35, 35, 35, 0], rules = ["no-minimum", "after-discounts", "after-discounts", "after-discounts", "before-discounts", "after-discounts", "after-discounts", "after-discounts", "after-discounts", "after-discounts", "after-discounts", "after-discounts", "no-minimum", "not-stated", "no-minimum", "not-stated", "not-stated", "after-discounts", "subtotal", "after-discounts", "not-stated", "after-discounts", "after-discounts", "not-stated", "no-minimum"];
     const usd = cents => (cents/100).toLocaleString('en-US',{style:'currency',currency:'USD'});
     function estimate(i,a,b){
       const valid = v => /^(?:\d{1,7}(?:\.\d{0,2})?|\.\d{1,2})$/.test(v.trim());
       if(!valid(a)||!valid(b)) return ['Check both amounts','Use nonnegative dollar amounts with up to two decimal places.'];
       const before=Math.round(Number(a)*100), off=Math.round(Number(b)*100), net=before-off;
       if(off>before||!before) return ['Check the cart','Enter a positive cart and a discount no larger than the cart.'];
-      if(limits[i]===null) return ['Guest rates apply',usd(net)+' after discount. No guest threshold is listed here. Check the member options below.'];
-      const min=limits[i]*100;
+      if(limits[i]===null) return ['Check member options',usd(net)+' after discount. No guest threshold is listed here. See the member terms in the table.'];
+      const min=Math.round(limits[i]*100);
       if(!min) return ['No minimum on most items',usd(net)+' after discount. Check for item exceptions.'];
       const gap=x=>x<min?usd(min-x)+' short':'Minimum met';
-      if(i===2) return ['Check both totals','Sephora does not specify when it checks the $50 minimum. Before the code ('+usd(before)+') — '+gap(before)+'. After ('+usd(net)+') — '+gap(net)+'.'];
+      if(rules[i]==='subtotal') return ['Check the eligible subtotal','REI says discounts can change the subtotal. Compare the $100 nonmember minimum with your checkout subtotal. Before: '+usd(before)+'. After: '+usd(net)+'.'];
+      if(rules[i]==='not-stated') return ['Check both totals','Coupon timing is unclear. '+(i===15?'Over $89':usd(min))+' required. Before ('+usd(before)+'): '+gap(before)+'. After ('+usd(net)+'): '+gap(net)+'. Confirm at checkout.'];
+      if(rules[i]==='before-discounts') return [before===min?'Check shipping at $49':gap(before),'Chewy uses the pre-discount subtotal of '+usd(before)+'. Its detailed rule says $49 or more, but its heading says over $49. After coupon: '+usd(net)+'.'];
       return [gap(net),usd(before)+' − '+usd(off)+' = '+usd(net)+' against a '+usd(min)+' minimum.'+(net<min?' Compare the gap with the shipping fee before adding an item.':'')];
     }
     const byId=id=>document.getElementById(id);
@@ -458,7 +523,7 @@
     const emptyMessage = document.querySelector('#filter-empty');
 
     function normalizeRetailer(value) {
-      return value.toLowerCase().replace(/[^a-z0-9]/g, '');
+      return value.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g, '');
     }
 
     function filterPolicies() {
